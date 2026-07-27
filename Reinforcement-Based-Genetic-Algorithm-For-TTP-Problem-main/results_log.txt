@@ -1,2 +1,0 @@
-Iteration	Best Fitness	Max Weight
-1	4835.0	5780.0
